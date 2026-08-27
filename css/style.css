@@ -1,0 +1,4128 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'poppins';
+}
+@font-face {
+    font-family: 'poppins';
+    src: url(../fonts/Poppins-Thin.ttf);
+    font-weight: 200;
+}
+@font-face {
+    font-family: 'poppins';
+    src: url(../fonts/Poppins-LightItalic.ttf);
+    font-weight: 300;
+}
+@font-face {
+    font-family: 'poppins';
+    src: url(../fonts/Poppins-Regular.ttf);
+    font-weight: 400;
+}
+@font-face {
+    font-family: 'poppins';
+    src: url(../fonts/Poppins-Medium.ttf);
+    font-weight: 500;
+}
+@font-face {
+    font-family: 'poppins';
+    src: url(../fonts/Poppins-SemiBold.ttf);
+    font-weight: 600;
+}
+@font-face {
+    font-family: 'poppins';
+    src: url(../fonts/Poppins-Bold.ttf);
+    font-weight: 700;
+}
+@font-face {
+    font-family: 'poppins';
+    src: url(../fonts/Poppins-Black.ttf);
+    font-weight: 800;
+}
+
+body{
+    background-color: rgb(215, 215, 215);   
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+#homePageContainner{
+    width: 100%;
+}
+#headerSection{
+    width: 100%;
+    height: 50vh;
+    background-color: rgb(233, 233, 233);
+    padding: 5px 20px 0 20px;
+}
+#headerBox{
+    width: 100%;
+    height: 23%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid  rgb(95, 55, 227);
+    
+}
+#logo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#logoBox{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+    border: 4px solid rgb(95, 55, 227);
+}
+#logoBox > p:first-child{
+    font-weight: bolder;
+    color: rgb(95, 55, 227);
+    font-size: 19px;
+}
+#logo > p:nth-child(2){
+    font-size: 13px;
+    font-weight: bold;
+    color: rgb(95, 55, 227);
+    letter-spacing: 1.1px;
+    text-shadow: 0 0 10px rgba(95, 55, 227, 0.1);
+}
+#hamburgerIcon{
+    display: none;
+    border: none;
+    background-color: rgb(233, 233, 233);
+}
+#hamburgerNavContainner{
+    position: absolute;
+    top: 5rem;
+    right: 0.7rem;
+    display: none;
+    
+}
+#hamburgerNav{
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+}
+#mainNavigation{
+    display: block;
+}
+#navigationBox{
+    display: flex;
+    gap: 30px;
+}
+#navigationBox p{
+   font-size: 13px;
+   cursor: pointer;
+   
+}
+#logIn{
+    padding: 4px 14px;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 2px;
+    font-size: 12px;
+    cursor: pointer;
+}
+#signUp{
+   padding:  4px 8px;
+   border: none;
+   background-color: black;
+   color: white;
+   border-radius: 2px;
+   font-size: 12px;
+   cursor: pointer;
+}
+#introText{
+    width: 100%;
+    height: 75%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+
+}
+#introText > p:first-child{
+   color: rgb(95, 55, 227);
+   font-weight: bolder;
+   font-size: 30px;
+}
+#introTextJoinPara{
+    display: flex;
+    gap: 7px;
+    font-weight: bolder;
+    font-size: 30px;
+    
+}
+#introTextJoinPara > p:first-child{
+    color: rgb(95, 55, 227);
+}
+#introTextJoinPara > p:nth-child(2){
+    color: transparent;
+    -webkit-text-stroke: 1px black;
+}
+#introText > p:nth-child(3){
+    font-weight: 500;
+}
+#introText > p:nth-child(4){
+    font-weight: 500;
+    padding-top: 5px;
+}
+
+/* SHOW TOURNAMENT STYLING */
+#showTournamentSection{
+    width: 100%;
+    height: 75vh;
+    margin-top: 30px;
+    background-color: rgb(95, 55, 227);
+}
+#showTournamentSection > p:first-child{
+    padding-top: 10px;
+    padding-bottom: 20px;
+    font-size: 25px;
+    font-weight: bolder;
+    text-align: center;
+    color: rgb(233, 233, 233);
+}
+#showTournamentContainner{
+    width: 100%;
+    height: 85%;
+    display: flex;
+    gap: 23px;
+}
+#showTournamentLeft{
+  width: 7%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+#showTournamentLeftChild{
+    width: 100%;
+    height: 75%;
+    background-color: black;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    background-image: url(../images/cafchampionsleauge.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    border-top: 2px solid rgb(233, 233, 233);
+    border-right: 2px solid rgb(233, 233, 233);
+    border-bottom: 2px solid rgb(233, 233, 233);
+}
+#showTournamentCenter{
+    width: 88%;
+    height: 100%;
+    display: flex;
+    gap: 23px;
+    align-items: center;
+}
+#showTournamentCenterBoxOne{
+    width: 20%;
+    height: 90%;
+    background-color: white;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/olympicslogo.jpeg);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxTwo{
+    width: 20%;
+    height: 90%;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/uefachampionsleaguelogo.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxThree{
+    width: 20%;
+    height: 90%;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/fifaworldcup.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxFour{
+    width: 20%;
+    height: 90%;
+    background-color: black;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/premierleague.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxFive{
+    width: 20%;
+    height: 90%;
+    background-color: black;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/motogplogo.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxFive > p:first-child{
+    text-align: center;
+    padding-top: 50px;
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    -webkit-text-stroke: 1.5px black;
+}
+#showTournamentRight{
+  width: 7%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+#showTournamentRightChild{
+    width: 100%;
+    height: 75%;
+    background-color: black;
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+    background-image: url(../images/europaleague.jpeg);
+    background-position: center ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    border-top: 2px solid white;
+    border-left: 2px solid white;
+    border-bottom: 2px solid white;
+}
+
+/* TABLE AND FIXTURES DESIGNS */
+
+#tableAndFixturesSection{
+    width: 100%;
+    height: 75vh;
+    margin-top: 30px;
+    background-color: rgb(233, 233, 233);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#tableBox{
+    width: 30%;
+    height: 83%; 
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid rgb(95, 55, 227);
+}
+#tableBoxTop{
+    width: 100%;
+    height: 15%;
+    background-color: rgb(215, 215, 215);
+    border-top-left-radius: 19px;
+    border-top-right-radius: 19px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1.5px solid rgb(165, 165, 165);
+    gap: 14px;
+    padding-left: 13px;
+}
+#tableBoxTop > section:first-child{
+      width: 40px;
+      height: 40px;
+      background-image: url(../images/premierleague.jpeg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      border-radius: 50%;
+}
+#tableBoxTopText{
+    width: 85%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+#tableBoxTopText > p:first-child{
+    padding-top: 4px;
+    font-size: 14px;
+    font-weight: 500;
+}
+#tableBoxTopText > p:nth-child(2){
+     font-size: 13px;    
+}
+#tableBoxDown{
+    width: 100%;
+    height: 85%;
+    background-color: rgb(215, 215, 215);
+    border-bottom-left-radius: 19px;
+    border-bottom-right-radius: 19px;
+    display: flex;
+    padding-top: 20px;
+}
+#PLtablePosition{
+   width: 14%;
+   height: 100%;
+   display: flex;
+   flex-direction: column;  
+}
+#PLtablePosition > p:first-child{
+   font-size: 13px;
+   color: rgb(62, 62, 62);
+   text-align: center;
+   padding-bottom: 17px;
+   background-color: rgb(215, 215, 215);
+}
+#PLtablePosition > section:nth-child(2){
+    width: 100%;
+    height: 12.5%;
+    border-bottom: 1.5px solid rgb(165, 165, 165);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: rgb(62, 62, 62);
+}
+#PLtablePosition >section:nth-child(3){
+    width: 100%;
+    height: 12.5%;
+    border-bottom: 1.5px solid rgb(165, 165, 165);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: rgb(62, 62, 62);
+}
+#PLtablePosition > section:nth-child(4){
+    width: 100%;
+    height: 12.5%;
+    border-bottom: 1.5px solid rgb(165, 165, 165);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: rgb(62, 62, 62);
+}
+#PLtablePosition > section:nth-child(5){
+    width: 100%;
+    height: 12.5%;
+    border-bottom: 1.5px solid rgb(165, 165, 165);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: rgb(62, 62, 62);
+}
+#PLtablePosition > section:nth-child(6){
+    width: 100%;
+    height: 12.5%;
+    border-bottom: 1.5px solid rgb(165, 165, 165);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: rgb(62, 62, 62);
+}
+#PLtablePosition > section:nth-child(7){
+    width: 100%;
+    height: 12.5%;
+    border-bottom: 1.5px solid rgb(165, 165, 165);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: rgb(62, 62, 62);
+}
+#PLtablePosition > section:nth-child(8){
+    width: 100%;
+    height: 12.5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: rgb(62, 62, 62);
+}
+
+
+#PLtableTeams{
+   width: 50%;
+   height: 100%;
+   display: flex;
+   flex-direction: column;
+}
+#PLtableTeams > p:first-child{
+   font-size: 13px;
+   color: rgb(62, 62, 62);
+   padding-bottom: 17px;
+   background-color: rgb(215, 215, 215);
+   padding-left: 5px;
+}
+.teamsStyle{
+    width: 100%;
+    height: 12.5%;
+    border-bottom: 1.5px solid rgb(165, 165, 165);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: rgb(62, 62, 62);
+    padding-left: 5px;
+}
+.teamsStyleLast{
+    width: 100%;
+    height: 12.5%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: rgb(62, 62, 62);
+    padding-left: 5px;
+}
+.teamlogo{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+}
+
+
+#PLtableMatchPlayed{
+   width: 12%;
+   height: 100%;
+}
+#PLtableMatchPlayed > p:first-child{
+   font-size: 13px;
+   color: rgb(62, 62, 62);
+   text-align: center;
+   padding-bottom: 17px;
+}
+.tableStats{
+    width: 100%;
+    height: 12.5%;
+    border-bottom: 1.5px solid rgb(165, 165, 165);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 14px;
+    color: rgb(62, 62, 62);
+}
+.tableStatsE{
+    width: 100%;
+    height: 12.44%;
+    border-bottom: 1.5px solid rgb(165, 165, 165);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 14px;
+    color: rgb(62, 62, 62);
+}
+.tableStatsEX{
+    width: 100%;
+    height: 12.40%;
+    border-bottom: 1.5px solid rgb(165, 165, 165);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 14px;
+    color: rgb(62, 62, 62);
+}
+.tableStatsLast{
+    width: 100%;
+    height: 12.5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 14px;
+    color: rgb(62, 62, 62);
+
+}
+
+#PLtableGoalD{
+   width: 12%;
+   height: 100%;
+}
+#PLtableGoalD > p:first-child{
+   font-size: 13px;
+   color: rgb(62, 62, 62);
+   text-align: center;
+   padding-bottom: 17px;
+}
+#PLtablePoint{
+   width: 12%;
+   height: 100%;
+}
+#PLtablePoint > p:first-child{
+   font-size: 13px;
+   color: rgb(62, 62, 62);
+   text-align: center;
+   padding-bottom: 17px;
+}
+
+/* FIXURES STYLING */
+#fixturesBox{
+    width: 30%;
+    height: 83%; 
+    border-radius: 15px;
+    background-image: url(../images/rashfordheaderimage.jpeg);
+    background-position: contain;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 2px solid rgb(95, 55, 227);
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 10px;
+}
+#fixturesContainner{
+    width: 67%;
+    height: 95%;
+    display: flex;
+    flex-direction: column;
+}
+#fixturesContainnerText{
+    width: 100%;
+    height: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#fixturesContainnerText > p:first-child{
+     font-size: 22px;
+     font-weight: bold;
+     color: rgb(233, 233, 233);
+}
+#fixturesContainnerBody{
+    width: 100%;
+    height: 85%;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+.fixturesDesign{
+    width: 100%;
+    height: 14%;
+    background-color: rgb(215, 215, 215);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    font-weight: 500;
+}
+.verusDesign{
+    font-size: 18px;
+}
+
+
+#adminDashboard{
+    width: 100%;
+    height: 100vh;
+    display: none;
+}
+#adminDashboardContainner{
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+/* LEFF ADMIN DASHBOARD */
+#leftAdminDashboard{
+  width: 18.8%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(95, 55, 227);
+  position: relative;
+  
+}
+#leftAdminDashboardHeader{
+    width: 100%;
+    height: 20%;
+    margin-bottom: 5px;
+    position: relative;
+    
+}
+#leftAdminDashboardHeaderContainner{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: sticky;
+
+}
+#logoAdminDashboard{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 6px;
+}
+#logoBoxAdminDashboard{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 5px solid rgb(233, 233, 233);
+}
+#logoBoxAdminDashboard > p:first-child{
+    font-weight: bolder;
+    color: rgb(233, 233, 233);
+    font-size: 24px;
+}
+#logoAdminDashboard > p:nth-child(2){
+    font-size: 16px;
+    font-weight: bold;
+    color: rgb(233, 233, 233);
+    letter-spacing: 1.1px;
+    text-shadow: 0 0 10px rgba(95, 55, 227, 0.1);
+}
+
+#leftAdminDashboardSider{
+    
+    width: 100%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+    overflow-y: auto;
+}
+
+/* GENERAL DROPDOWN STYLING */
+
+.paraSpacing > p:first-child{
+    margin-bottom: 8px;
+}
+.sidemenuDetails{
+    display: flex;
+    gap: 15px;
+    
+}
+.sidemenuDetails > i:first-child{
+    color: rgb(215, 215, 215);
+    font-size: 14px;
+}
+.sidemenuDetails > p:nth-child(2){
+    color: rgb(215, 215, 215);
+    font-size: 12px;
+    font-weight: 500;
+}
+.sidemenu > i:nth-child(2){
+    color: rgb(215, 215, 215);
+    font-size: 10px;
+}
+/* END */
+
+#dashboardBox{
+    width: 65%;
+    min-height: 2.5rem;
+    cursor: pointer;
+}
+#dashboardItems{
+    width: 100%;  
+    min-height: 2.5rem;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 49px;
+    margin-bottom: 5px;
+}
+#homeDownArrow{
+    color: rgb(215, 215, 215);
+    font-size: 10px;
+    display: none;
+}
+#dashboardActiveState{
+    width: 100%;
+    min-height: 3rem;
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: space-between; */
+    font-weight: 500;
+    color: rgb(215, 215, 215);
+    display: none;
+    padding-left: 28px;
+    font-size: 12px;
+   
+}
+
+/* Players Styling */
+#playersBox{
+    width: 65%;
+    min-height: 2.5rem;
+    cursor: pointer;
+    
+}
+#playersItems{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    width: 100%;  
+    height: 2.5rem; 
+    margin-bottom: 5px;
+}
+#playerActiveState{
+    width: 100%;
+    min-height: 3rem;
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 500;
+    color: rgb(215, 215, 215);
+    display: none;
+    padding-left: 28px;
+    font-size: 12px;
+}
+
+#playersDownArrow{
+    color: rgb(215, 215, 215);
+    font-size: 10px;
+    display: none;
+}
+
+/* TEAMS STYLING */
+#teamsBox{
+    width: 65%;
+    min-height: 2.5rem;
+    cursor: pointer;
+    
+}
+#teamsItems{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    width: 100%;  
+    height: 2.5rem; 
+    margin-bottom: 5px;
+}
+#teamsActiveState{
+    width: 100%;
+    min-height: 3rem;
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 500;
+    color: rgb(215, 215, 215);
+    display: none;
+    padding-left: 28px;
+    font-size: 12px;
+}
+
+#teamsDownArrow{
+    color: rgb(215, 215, 215);
+    font-size: 10px;
+    display: none;
+}
+
+/* COACHES STYLING */
+#coachesBox{
+    width: 65%;
+    min-height: 2.5rem;
+    cursor: pointer;
+    
+}
+#coachesItems{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    width: 100%;  
+    height: 2.5rem; 
+    margin-bottom: 5px;
+}
+#coachesActiveState{
+    width: 100%;
+    min-height: 3rem;
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 500;
+    color: rgb(215, 215, 215);
+    display: none;
+    padding-left: 28px;
+    font-size: 12px;
+}
+
+#coachesDownArrow{
+    color: rgb(215, 215, 215);
+    font-size: 10px;
+    display: none;
+}
+
+
+/* LEAGUE STYLING */
+#leaguesBox{
+    width: 65%;
+    min-height: 2.5rem;
+    cursor: pointer;
+    
+}
+#leaguesItems{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    width: 100%;  
+    height: 2.5rem; 
+    margin-bottom: 5px;
+}
+#leaguesActiveState{
+    width: 100%;
+    min-height: 3rem;
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 500;
+    color: rgb(215, 215, 215);
+    display: none;
+    padding-left: 28px;
+    font-size: 12px;
+}
+
+#leaguesDownArrow{
+    color: rgb(215, 215, 215);
+    font-size: 10px;
+    display: none;
+}
+/* TOURNAMENT STYLING */
+#tournamentBox{
+    width: 65%;
+    min-height: 2.5rem;
+    cursor: pointer;
+    
+}
+#tournamentItems{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    width: 100%;  
+    height: 2.5rem; 
+    margin-bottom: 5px;
+}
+#tournamentActiveState{
+    width: 100%;
+    min-height: 3rem;
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 500;
+    color: rgb(215, 215, 215);
+    display: none;
+    padding-left: 28px;
+    font-size: 12px;
+}
+
+#tournamentDownArrow{
+    color: rgb(215, 215, 215);
+    font-size: 10px;
+    display: none;
+}
+
+/* STATS STYLING */
+#statsBox{
+    width: 65%;
+    min-height: 2.5rem;
+    cursor: pointer;
+    
+}
+#statsItems{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    width: 100%;  
+    height: 2.5rem; 
+    margin-bottom: 5px;
+}
+#statsActiveState{
+    width: 100%;
+    min-height: 3rem;
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 500;
+    color: rgb(215, 215, 215);
+    display: none;
+    padding-left: 28px;
+    font-size: 12px;
+}
+#statsDownArrow{
+    color: rgb(215, 215, 215);
+    font-size: 10px;
+    display: none;
+}
+
+/* TABLE STYLING */
+#tableSiderBox{
+    width: 65%;
+    min-height: 2.5rem;
+    cursor: pointer;
+    
+}
+#tableSiderItems{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    width: 100%;  
+    height: 2.5rem; 
+    margin-bottom: 5px;
+}
+#tableSiderActiveState{
+    width: 100%;
+    min-height: 3rem;
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 500;
+    color: rgb(215, 215, 215);
+    display: none;
+    padding-left: 28px;
+    font-size: 12px;
+}
+#tableSiderDownArrow{
+    color: rgb(215, 215, 215);
+    font-size: 10px;
+    display: none;
+}
+
+#newsBox{
+    width: 65%;
+    min-height: 2.5rem;
+    cursor: pointer;
+    
+}
+
+#newsItems{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    width: 100%;  
+    height: 2.5rem; 
+    margin-bottom: 5px;
+}
+#newsActiveState{
+    width: 100%;
+    min-height: 3rem;
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 500;
+    color: rgb(215, 215, 215);
+    display: none;
+    padding-left: 28px;
+    font-size: 12px;
+}
+
+#newsDownArrow{
+    color: rgb(220, 220, 220);
+    font-size: 10px;
+    display: none;
+}
+
+/* RIGHT ADMIN DASHBOARD */
+#rightAdminDashboard{
+  width: 82%;
+  height: 100%;
+  background-color: rgb(215, 215, 218);
+}
+#rightAdminDashboardHeader{
+    width: 100%;
+    height: 15%;
+    padding: 10px 30px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+#rightAdminDashboardHeaderLeft{
+    width: 30%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding-bottom: 16px;
+}
+#rightAdminDashboardHeaderLeft > i:first-child{
+    font-size: 30px;
+}
+#rightAdminDashboardHeaderLeft > p:nth-child(2){
+    font-size: 20px;
+    font-weight: 500;
+}
+#rightAdminDashboardHeaderRight{
+    width: 17%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: end;
+    
+}
+.rightAdminDashboardHeaderRightBoxes{
+    width: 26%;
+    height: 64%;
+    background-color: rgb(244, 244, 244);
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    color: rgb(62, 62, 62);
+    position: relative;
+}
+#adminImage{
+    width: 26%;
+    height: 60%;
+    background-color: rgb(244, 244, 244);
+    border-radius: 6px;
+    background-image: url(../images/elizeu-dias-2EGNqazbAMk-unsplash.jpg);
+    background-position: contain;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#adminMenuContainer{
+    top: 3rem;
+    width: 5rem;
+    height: 5rem;
+    right: 1rem;
+    position: absolute;
+    background-color: transparent;
+    display: none;
+}
+#adminMenu{
+    width: 5rem;
+    height: 5rem;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+#adminHome{
+    width: 3rem;
+    height: 3rem;
+    background-color: rgb(95, 55, 227);
+    color: rgb(244, 244, 244);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+    font-size: 12px;
+    border-radius: 3px;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+#adminLogOut{
+    width: 3rem;
+    height: 3rem;
+    background-color: rgb(95, 55, 227);
+    color: rgb(244, 244, 244);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    border-radius: 3px;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+#lateradminDashboardRight{
+    width: 100%;
+    height: 83%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+}
+#adminDashboardShortRecordsContainner{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+#adminDashboardShortRecords{
+    width: 94.2%;
+    height: 90%;
+    background-color: rgb(244, 244, 244);
+    border-radius: 6px;
+    display: flex;
+    padding-left: 27px;
+
+}
+.eachShortRecords{
+    height: 100%;
+    width: 25%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.eachShortRecords > div:first-child{
+    width: 3.3rem;
+    height: 3.3rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    color: rgb(233, 233, 233);
+}
+.recordOneColor{
+  background-color: rgb(95, 55, 227);
+}
+.recordTwoColor{
+  background-color: rgb(225, 109, 0);
+}
+.recordThreeColor{
+  background-color: rgb(230, 161, 0);
+}
+.eachShortRecordsDetails{
+    display: flex;
+    flex-direction: column;
+}
+.eachShortRecordsDetails > p:first-child{
+    font-weight: 500;
+    color: rgba(0,0,0, 0.6);
+}
+.eachShortRecordsDetails > p:nth-child(2){
+    color: black;
+    font-weight: bold;
+    font-size: 23px;
+}
+
+#rightAdminDashboardMain{
+    width: 100%;
+    height: 60%;
+    margin-top: 27px;
+    display: flex;
+    justify-content: center;
+}
+#rightAdminDashboardMainParent{
+    width: 94.2%;
+    height: 100%;
+    display: flex;
+    gap: 25px;
+}
+#rightAdminDashboardMainLeft{
+    width: 50%;
+    height: 100%;
+    background-color: rgb(244, 244, 244);
+    border-radius: 7px;
+}
+#rightAdminDashboardMainLeftHeader{
+    width: 100%;
+    height: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#rightAdminDashboardMainLeftHeader > p:first-child{
+    color: rgb(95, 55, 227);
+    font-weight: bold;
+    letter-spacing: 1.1px;
+    font-size: 20px;
+}
+#rightAdminDashboardMainLeftHeader > p:nth-child(2){
+    color: rgb(95, 55, 227);
+    font-weight: 600;
+    font-size: 17px;
+}
+
+#rightAdminDashboardMainLeftTop3Parent{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    justify-content: center;
+    
+}
+#rightAdminDashboardMainLeftTop3{
+    width: 73%;
+    height: 100%;
+    display: flex;
+    gap: 3px;
+}
+.eachTop3{
+    width: 33.3%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+}
+.eachTop3 > p:nth-child(2){
+    font-size: 13px;
+    color: rgba(0,0,0, 0.9);
+}
+#teamsArsenalProfile{
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background-color: blue;
+    background-image: url(../images/arsenallogo.jpeg);
+    background-position: contain;
+    background-size: cover;
+}
+.rankingPositionTop3{
+    width: 0.9rem;
+    height: 0.9rem;
+    background-color: rgb(177, 177, 177);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+.rankingPositionTop3 > p:first-child{
+    font-size: 11px;
+    font-weight: 500;
+    padding-right: 1px;
+}
+.top3PointSection{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    padding-left: 8px;
+}
+.teamsArsenalColor{
+    font-size: 8px;
+    padding-bottom: 1px;
+    width: 0.8rem;
+    height: 0.8rem;
+    background-color: rgb(177, 177, 177);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(233, 233, 233);
+}
+.top3PointSection > p:nth-child(2){
+    font-size: 11px;
+    font-weight: 500;
+    color: rgba(0,0,0, 0.7);
+}
+
+#teamsPSGProfile{
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background-color: blue;
+    background-image: url(../images/psgmainlogo.jpeg);
+    background-position: center;
+    background-size: cover;
+}
+.teamsStarPSGColor{
+    background-color: rgb(225, 132, 3);
+    font-size: 8px;
+    padding-bottom: 1px;
+    width: 0.8rem;
+    height: 0.8rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(233, 233, 233);
+}
+.teamsPSGColor{
+    background-color: rgb(225, 132, 3);
+}
+
+#teamsMunichProfile{
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background-color: blue;
+    background-image: url(../images/munichlogo.jpeg);
+    background-position: contain;
+    background-size: cover;
+}
+.teamsStarMunichColor{
+    background-color: rgb(86, 53, 3);
+    font-size: 8px;
+    padding-bottom: 1px;
+    width: 0.8rem;
+    height: 0.8rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(233, 233, 233);
+}
+.teamsMunichColor{
+    background-color: rgb(86, 53, 3);
+}
+#rightAdminDashboardMainLeftRestTeam{
+    width: 100%;
+    height: 40%;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 3px;
+}
+.rankingRestTeamsEachBox{
+    display: flex;
+    width: 90%;
+    height: 25%;
+    justify-content: space-between;
+    align-items: center;
+}
+.eachTeamsNamePosPicContainer{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 7px;
+    align-items: center;
+}
+.eachTeamsNamePosPicContainer > p:first-child{
+    font-size: 14px;
+    font-weight: 500;
+}
+#manchersterUnitedLogo{
+    width: 2rem;
+    height: 2rem;
+    background-image: url(../images/manutdlogo.jpeg);
+    border-radius: 50%;
+    background-position: center;
+    background-size: cover;
+    border: 1px solid rgb(95, 55, 227);
+}
+.eachTeamsNamePosPicContainer > p:nth-child(3){
+    font-size: 15px;
+    font-weight: 500;
+}
+.rankingRestTeamsEachBox > p:nth-child(2){
+    font-size: 15px;
+    font-weight: 500;
+}
+
+#barcelonaLogo{
+    width: 2rem;
+    height: 2rem;
+    background-image: url(../images/barcelonalogo.jpeg);
+    border-radius: 50%;
+    background-position: contain;
+    background-size: cover;
+}
+#realmadridLogo{
+    width: 2rem;
+    height: 2rem;
+    background-image: url(../images/realmadridlogo.jpeg);
+    border-radius: 50%;
+    background-position: center;
+    background-size: cover;
+}
+#mancityLogo{
+    width: 2rem;
+    height: 2rem;
+    background-image: url(../images/mancitylogo.jpeg);
+    border-radius: 50%;
+    background-position: contain;
+    background-size: cover;
+}
+
+
+
+
+#rightAdminDashboardMainRight{
+    width: 50%;
+    height: 100%;
+    background-color: rgb(244, 244, 244);
+    border-radius: 7px;
+    background-image:linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url(../images/cucurella.jpeg);
+    background-position: contain;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 25px;
+}
+#rightAdminDashboardMainRight > div:first-child{
+    width: 20%;
+    height: 10%;
+    background-color: rgb(95, 55, 227);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    color: white;
+}
+#dashboardNewsDetails{
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding-right: 3rem;
+}
+#dashboardNewsheader{
+    display: flex;
+    align-items: center;
+}
+#dashboardNewsReporter{
+    display: flex;
+    gap: 5px;
+}
+#dashboardNewsReporter  > p:first-child{
+   color: white;
+   font-weight: 500;
+}
+#dashboardNewsReporter  > i:nth-child(2){
+   color: blue;
+   
+   
+}
+#dashboardNewsTime{
+    display: flex;
+    align-self: center;
+}
+#dashboardNewsTime > i:first-child{
+    color: white;
+    font-size: 22px;
+}
+#dashboardNewsTime > p:nth-child(2){
+    color: white;
+    font-size: 12px;
+    padding-top: 7px;
+}
+#dashboardNewsDetails > p:nth-child(2){
+    color: white;
+    font-weight: 600;
+}
+
+/* ADD PLAYERS */
+#playersInputBoxContainner{
+    width: 100%;
+    height: 80%;
+    display: none;
+}
+#playersInputBox{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+#playersInputBoxParent{
+    width: 95%;
+    height: 80%;
+    background-color: rgb(244, 244, 244);
+    border-radius: 9px;
+    display: flex;
+}
+#playersInputBoxLeft{
+    width: 30%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#playerDefaultPicture{
+    width: 70%;
+    height: 80%;
+    background-image: url(../images/messi.jpeg);
+    background-position: contain;
+    background-size: cover;
+    border-radius: 7px;
+}
+
+#playersInputBoxRight{
+    width: 70%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+#playersInput{
+   width: 100%;
+   height: 70%;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+#playersInput > div:first-child{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    gap: 15px;
+}
+#playersInput > div:nth-child(2){
+    width: 100%;
+    height: 50%;
+    display: flex;
+}
+.playersInputStyle{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    padding: 0 10px;
+    gap: 5px;
+}
+.playersInputStyle > label:first-child{
+   color: rgb(62, 62, 62);
+   font-size: 13px;
+}
+.playersInputStyle > input:nth-child(2){
+    width: 100%;
+    height: 50%;
+    background-color: transparent;
+    border: 1px solid rgb(62, 62, 62);
+    border-radius: 5px;
+    padding-left: 20px;
+}
+#playersSubmit{
+    width: 15%;
+    height: 20%;
+    background-color: black;
+    border: none;
+    color: rgb(244, 244, 244);
+    border-radius: 8px;
+}
+#addPlayerErrorMesseage{
+  text-align: center;
+  margin-top: 10px;
+}
+/* ADD TEAMS */
+#teamsInputBoxContainner{
+    width: 100%;
+    height: 80%;
+    display: none;
+}
+#teamsInputBox{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+#teamsInputBoxParent{
+    width: 95%;
+    height: 80%;
+    background-color: rgb(244, 244, 244);
+    border-radius: 9px;
+    display: flex;
+}
+#teamsInputBoxLeft{
+    width: 30%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#teamsDefaultPicture{
+    width: 70%;
+    height: 80%;
+    background-image: url(../images/psglogo.jpeg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 7px;
+}
+
+#teamsInputBoxRight{
+    width: 70%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+#teamsInput{
+   width: 100%;
+   height: 70%;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+#teamsInput > div:first-child{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    gap: 15px;
+}
+#teamsInput > div:nth-child(2){
+    width: 100%;
+    height: 50%;
+    display: flex;
+}
+.teamsInputStyle{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    padding: 0 10px;
+    gap: 5px;
+}
+.teamsInputStyle > label:first-child{
+   color: rgb(62, 62, 62);
+   font-size: 13px;
+}
+.teamsInputStyle > input:nth-child(2){
+    width: 100%;
+    height: 50%;
+    background-color: transparent;
+    border: 1px solid rgb(62, 62, 62);
+    border-radius: 5px;
+    padding-left: 20px;
+}
+#teamSubmit{
+    width: 15%;
+    height: 20%;
+    background-color: black;
+    border: none;
+    color: rgb(244, 244, 244);
+    border-radius: 8px;
+}
+/* ADD COACHES*/
+#coachesInputBoxContainner{
+    width: 100%;
+    height: 80%;
+    display: none;
+}
+#coachesInputBox{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+#coachesInputBoxParent{
+    width: 95%;
+    height: 80%;
+    background-color: rgb(244, 244, 244);
+    border-radius: 9px;
+    display: flex;
+}
+#coachesInputBoxLeft{
+    width: 30%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#coachesDefaultPicture{
+    width: 70%;
+    height: 80%;
+    background-image: url(../images/michealcarrick.jpeg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 7px;
+}
+
+#coachesInputBoxRight{
+    width: 70%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+#coachesInput{
+   width: 100%;
+   height: 70%;
+   display: flex;
+   flex-direction: column;
+}
+#coachesInput > div:first-child{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    gap: 15px;
+}
+#coachesInput > div:nth-child(2){
+    width: 100%;
+    height: 50%;
+    display: flex;
+}
+.coachesInputStyle{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    padding: 0 10px;
+    gap: 5px;
+}
+.coachesInputStyle > label:first-child{
+   color: rgb(62, 62, 62);
+   font-size: 13px;
+}
+.coachesInputStyle > input:nth-child(2){
+    width: 100%;
+    height: 50%;
+    background-color: transparent;
+    border: 1px solid rgb(62, 62, 62);
+    border-radius: 5px;
+    padding-left: 20px;
+}
+
+/* DISPLAY PLAYERS */
+#displayPlayersContainner{
+    width: 100%;
+    height: 80%;
+    display: none;
+  
+}
+#displayPlayersParentBox{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#displayPlayersMainBox{
+   width: 70%;
+   height: 90%;
+   border-radius: 12px;
+}
+#displayPlayersHeader{
+    width: 100%;
+    height: 11%;
+    background-color: rgba(95, 55, 227, 0.2);
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+#displayPlayersHeader div{
+    font-weight: 600;
+    font-size: 15px;
+}
+#displayPlayersMain{
+    width: 100%;
+    height: 89%;
+    background-color: rgb(244, 244, 244);
+    border-bottom-left-radius: 11px;
+    border-bottom-right-radius: 11px;
+    padding-top: 20px;
+}
+#displayPlayerDetailsBox{
+    width: 100%;
+    height: 11%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+}
+#displayPlayerDetailsBox > p:first-child{
+    width: 45%;
+    height: 100%;
+    padding-left: 25px;
+    color: rgb(95, 55, 227);
+}
+#displayPlayerDetailsBox > p:nth-child(2){
+    width: 40%;
+    height: 100%;
+}
+#displayPlayerDetailsBox > p:nth-child(3){
+    width: 15%;
+    height: 100%;
+    text-align: center;
+    color: rgb(95, 55, 227);
+}
+
+/* DISPLAY TEAMS */
+#displayTeamsContainner{
+    width: 100%;
+    height: 80%;
+    display: none;
+}
+#displayTeamsParent{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#displayTeamsMainBox{
+    width: 85%;
+    height: 90%;
+}
+#displayTeamsHeader{
+    width: 100%;
+    height: 11%;
+    background-color: rgba(95, 55, 227, 0.2);
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+#displayTeamsHeader div{
+    font-weight: 600;
+    font-size: 15px;
+}
+#displayTeamsMain{
+    width: 100%;
+    height: 89%;
+    background-color: rgb(244, 244, 244);
+    border-bottom-left-radius: 11px;
+    border-bottom-right-radius: 11px;
+    padding-top: 20px;
+}
+#displayTeamsDetailsBox{
+    width: 100%;
+    height: 11%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+}
+#displayTeamsDetailsBox > p:first-child{
+    width: 32%;
+    height: 100%;
+    padding-left: 10px;
+}
+#displayTeamsDetailsBox > p:nth-child(2){
+    width: 28%;
+    height: 100%;
+}
+#displayTeamsDetailsBox > p:nth-child(3){
+    width: 20%;
+    height: 100%;
+    padding-left: 7px;
+}
+#displayTeamsDetailsBox > p:nth-child(4){
+    width: 20%;
+    height: 100%;
+    text-align: center;
+    
+}
+/* NEWS INTERFACE DESIGN */
+#newsInterface{
+    width: 100%;
+    height: 100vh;
+    display: none;
+}
+#newsInterfaceParent{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(215, 215, 215);
+}
+#newsHeader{
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 10px;
+}
+
+#newsHeaderParent{
+    width: 90%;
+    height: 100%;
+    border-bottom: 2px solid rgb(95, 55, 227);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#newsHeaderParent > p:first-child{
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(95, 55, 227);
+}
+
+
+
+
+
+
+/* SIGN IN INTERFACE DESIGN */
+#signUpInterface{
+    width: 100%;
+    height: 100vh;
+    display: none;
+}
+#signUpInterfaceContainner{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    background-color: rgb(233, 233, 233);
+}
+
+#signUpLeftSide{
+    width: 34%;
+    height: 100%;
+    background-color: rgb(95, 55, 227);
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    padding-right: 4rem;
+
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        76% 100%,
+        0 100%
+    );
+}
+#signUpLeftSideBox{
+    width: 80%;
+    height: 80%;
+    margin-bottom: 20px;
+}
+#logoSignUp{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+#logoBoxSignUp{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 100%;
+    border: 5px solid rgb(233, 233, 233);
+}
+#logoBoxSignUp > p:first-child{
+    font-weight: bolder;
+    color: rgb(233, 233, 233);
+    font-size: 35px;
+}
+#logoSignUp > p:nth-child(2){
+    font-size: 26px;
+    font-weight: bold;
+    color: rgb(233, 233, 233);
+    letter-spacing: 1.1px;
+    text-shadow: 0 0 10px rgba(95, 55, 227, 0.1);
+}
+#signUpLeftSideBox > p:nth-child(2){
+  text-align: center;
+  display: none;
+  color: rgb(233, 233, 233);
+  font-weight: 500;
+}
+#signUpLeftSideBox > p:nth-child(3){
+    display: none;
+    color: rgb(233, 233, 233);
+    font-weight: 500;
+    text-align: center;
+}
+#signUpConnectSignIn{
+    display: flex;
+    gap: 5px;
+    margin-top: 18rem;
+}
+#signUpConnectSignIn > p:first-child{
+    font-size: 14px;
+}
+#SignUpToSignIn{
+    border: none;
+    background-color: transparent;
+    color: rgb(233, 233, 233);
+    font-weight: 500;
+    cursor: pointer;
+}
+#signUpConnectSignInMobile{
+    display: none;
+    width: 100%;
+    height: 5%;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 8px;
+    
+}
+#SignUpToSignInMobile{
+    border: none;
+    background-color: transparent;
+    color: rgb(95, 55, 227);
+    font-weight: 500;
+    cursor: pointer;
+}
+#signUpConnectSignInMobile > p:first-child{
+    font-size: 14px;
+}
+#signUpRightSide{
+    flex: 1;
+    height: 100%;
+    background-color: rgb(233, 233, 233);
+
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    padding-right: 50px;
+    position: relative;
+}
+#signUpErrorMessage{
+    position: absolute;
+    top: 3rem;
+    right: 2rem;
+    font-size: 13px;
+}
+#signBox{
+    width: 50%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+#signBox > p:first-child{
+    text-align: center;
+    font-size: 20px;
+    font-weight: 500;
+    padding-bottom: 8px;
+}
+#signBox > p:nth-child(2){
+    color: rgb(62, 62, 62);
+    text-align: center;
+    font-size: 13px;  
+    padding-bottom: 2rem;
+}
+#googleAppleSection{
+    width: 100%;
+    height: 8%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 3px;
+}
+#googleBox{
+    width: 45%;
+    height: 100%;
+    border-radius: 5px;
+    border: 1px solid rgb(62, 62, 62);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+#googleBox:hover{
+    background-color: rgba(95, 55, 227, 0.2);
+}
+#googleBox > i{
+    color: rgb(62, 62, 62);
+}
+#googleBox > p:nth-child(2){
+    font-size: 11px;
+    font-weight: 500;
+}
+#appleBox{
+    width: 45%;
+    height: 100%;
+    border: 1px solid rgb(62, 62, 62);
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+#appleBox:hover{
+    background-color: rgba(95, 55, 227, 0.2);
+}
+#appleBox > i{
+    color: rgb(62, 62, 62);
+}
+#appleBox > p:nth-child(2){
+    font-size: 11px;
+    font-weight: 500;
+}
+#orWithEmailSection{
+   width: 100%; 
+   height: 10%;
+   display: flex;
+   justify-content: center;
+   gap: 6px;
+   margin-bottom: 20px;
+}
+#orWithEmailSection > div:first-child{
+    width: 37%;
+    height: 85%;
+    border-bottom: 1px solid rgb(62, 62, 62);
+}
+#withEmailText{
+    width: 26%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    font-size: 12px;
+    color: rgb(62, 62, 62);
+}
+
+#orWithEmailSection > div:nth-child(3){
+    width: 37%;
+    height: 85%;
+    border-bottom: 1px solid rgb(62, 62, 62);
+}
+.labelStyle{
+    font-size: 12px;
+    font-weight: 500;
+    color: rgb(62, 62, 62);
+    margin-bottom: 10px;
+}
+#userEmail{
+    background-color: transparent;
+    border: 1px solid rgb(62, 62, 62);
+    width: 100%;
+    height: 8%;
+    border-radius: 5px;
+    padding-left: 15px;
+    color: rgb(62, 62, 62);
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+#userEmail::placeholder{
+   font-size: 11px;
+}
+#userPassword{
+    background-color: transparent;
+    border: 1px solid rgb(62, 62, 62);
+    width: 100%;
+    height: 8%;
+    border-radius: 5px;
+    padding-left: 15px;
+    color: rgb(62, 62, 62);
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+#userPassword::placeholder{
+  font-size: 25px;
+  color: rgb(23, 23, 23);
+}
+#confirmPassword{
+    background-color: transparent;
+    border: 1px solid rgb(62, 62, 62);
+    width: 100%;
+    height: 8%;
+    border-radius: 5px;
+    padding-left: 15px;
+    color: rgb(62, 62, 62);
+    font-size: 13px;
+}
+#confirmPassword::placeholder{
+  font-size: 13px;
+  color: rgb(23, 23, 23);
+}
+#signUpBtnSection{
+    width: 100%;
+    height: 7%;
+    display: flex;
+    justify-content: center;
+    margin-top: 12px;
+}
+#signUpBtn{
+    width: 30%;
+    height: 100%;
+    border: none;
+    background-color: rgb(95, 55, 227);
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+    color: rgb(233, 233, 233);
+}
+/* LOG IN INTERFACE DESIGN */
+
+#logInInterface{
+    width: 100%;
+    height: 100vh;
+    display: none;
+}
+#logInInterfaceContainner{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    background-color: rgb(233, 233, 233);
+}
+#logInLeftSide{
+    flex: 1;
+    height: 100%;
+    background-color: rgb(233, 233, 233);
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+#logInBox{
+    width: 50%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+#logInBox > p:first-child{
+    text-align: center;
+    font-size: 20px;
+    font-weight: 500;
+    padding-bottom: 8px;
+}
+#logInBox > p:nth-child(2){
+    color: rgb(62, 62, 62);
+    text-align: center;
+    font-size: 13px;  
+    padding-bottom: 2rem;
+}
+#logInGoogleAppleSection{
+    width: 100%;
+    height: 8%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 3px;
+}
+#logInGoogleBox{
+    width: 45%;
+    height: 100%;
+    border-radius: 5px;
+    border: 1px solid rgb(62, 62, 62);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+#logInGoogleBox:hover{
+    background-color: rgba(95, 55, 227, 0.2);
+}
+#logInGoogleBox > i{
+    color: rgb(62, 62, 62);
+}
+#logInGoogleBox > p:nth-child(2){
+    font-size: 11px;
+    font-weight: 500;
+}
+#logInAppleBox{
+    width: 45%;
+    height: 100%;
+    border: 1px solid rgb(62, 62, 62);
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+#logInAppleBox:hover{
+    background-color: rgba(95, 55, 227, 0.2);
+}
+#logInAppleBox > i{
+    color: rgb(62, 62, 62);
+}
+#logInAppleBox > p:nth-child(2){
+    font-size: 11px;
+    font-weight: 500;
+}
+#logInOrWithEmailSection{
+   width: 100%; 
+   height: 10%;
+   display: flex;
+   justify-content: center;
+   gap: 6px;
+   margin-bottom: 20px;
+}
+#logInOrWithEmailSection > div:first-child{
+    width: 37%;
+    height: 85%;
+    border-bottom: 1px solid rgb(62, 62, 62);
+}
+#logInWithEmailText{
+    width: 26%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    font-size: 12px;
+    color: rgb(62, 62, 62);
+}
+
+#logInOrWithEmailSection > div:nth-child(3){
+    width: 37%;
+    height: 85%;
+    border-bottom: 1px solid rgb(62, 62, 62);
+}
+
+#logInUserEmail{
+    background-color: transparent;
+    border: 1px solid rgb(62, 62, 62);
+    width: 100%;
+    height: 8%;
+    border-radius: 5px;
+    padding-left: 15px;
+    color: rgb(62, 62, 62);
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+#logInUserEmail::placeholder{
+   font-size: 11px;
+}
+#logInUserPassword{
+    background-color: transparent;
+    border: 1px solid rgb(62, 62, 62);
+    width: 100%;
+    height: 8%;
+    border-radius: 5px;
+    padding-left: 15px;
+    color: rgb(62, 62, 62);
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+#logInUserPassword::placeholder{
+  font-size: 25px;
+  color: rgb(23, 23, 23);
+}
+#forgotPassword{
+    width: 100%;
+    height: 6%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+#forgotPasswordBtn{
+    border: none;
+    background-color: transparent;
+    color: rgb(95, 55, 227);
+    font-weight: 500;
+    font-size: 13px;
+    cursor: pointer;
+}
+#logInBtnSection{
+    width: 100%;
+    height: 7%;
+    display: flex;
+    justify-content: center;
+    margin-top: 12px;
+}
+#logInBtn{
+    width: 100%;
+    height: 100%;
+    border: none;
+    background-color: rgb(95, 55, 227);
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+    color: rgb(233, 233, 233);
+}
+
+
+#logInRightSide{
+    width: 34%;
+    height: 100%;
+    background-color: rgb(95, 55, 227);
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    position: relative;
+
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        100% 100%,
+        24% 100%
+    );
+}
+#logInErrorMessage{
+    position: absolute;
+    top: 3rem;
+    right: 2rem;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+#logInRightSideBox{
+    width: 80%;
+    height: 80%;
+    margin-bottom: 20px;
+}
+#logoLogIn{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+#logoBoxLogIn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 100%;
+    border: 5px solid rgb(233, 233, 233);
+}
+#logoBoxLogIn > p:first-child{
+    font-weight: bolder;
+    color: rgb(233, 233, 233);
+    font-size: 35px;
+}
+#logoLogIn > p:nth-child(2){
+    font-size: 26px;
+    font-weight: bold;
+    color: rgb(233, 233, 233);
+    letter-spacing: 1.1px;
+    text-shadow: 0 0 10px rgba(95, 55, 227, 0.1);
+}
+
+#signInConnectSignUp{
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+    margin-top: 18rem;
+}
+#signInConnectSignUp > p:first-child{
+    font-size: 14px;
+}
+#SignInToSignUp{
+    border: none;
+    background-color: transparent;
+    color: rgb(233, 233, 233);
+    font-weight: 500;
+    cursor: pointer;
+}
+#signInConnectSignUpMobile{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    display: none;
+}
+#SignInToSignUpMobile{
+    border: none;
+    background-color: transparent;
+    color: rgb(95, 55, 227);
+    font-weight: 500;
+    cursor: pointer;
+}
+
+
+
+@media (max-width: 319.9px) {
+    #headerSection{
+    width: 100%;
+    height: 40vh;
+    background-color: rgb(233, 233, 233);
+    padding: 5px 20px 0 20px;
+}
+    #hamburgerIcon{
+    display: block;
+    font-size: 25px;
+}
+#mainNavigation{
+    display: none;
+}
+#logIn{
+    padding: 2px 8px;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 2px;
+    font-size: 8px;
+}
+#signUp{
+   padding:  2px 4px;
+   border: none;
+   background-color: black;
+   color: white;
+   border-radius: 2px;
+   font-size: 8px;
+}
+#introText{
+    width: 100%;
+    height: 75%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+
+}
+#introText > p:nth-child(3){
+    padding-top: 30px;
+    font-size: 12px;
+    font-weight: 500;
+}
+#introText > p:nth-child(4){
+    font-size: 12px;
+    font-weight: 500;
+    padding-top: 5px;
+}
+#showTournamentSection{
+    width: 100%;
+    height: 85vh;
+    margin-top: 30px;
+    background-color: rgb(95, 55, 227);
+}
+#showTournamentSection > p:first-child{
+    padding-top: 10px;
+    padding-bottom: 20px;
+    font-size: 25px;
+    font-weight: bolder;
+    text-align: center;
+    color: rgb(233, 233, 233);
+}
+#showTournamentContainner{
+    width: 100%;
+    height: 85%;
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+#showTournamentLeft{
+  width: 100%;
+  height: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#showTournamentLeftChild{
+    width: 97%;
+    height: 100%;
+    background-color: black;
+    border-radius: 12px;
+    background-image: url(../images/fifaworldcup.jpeg);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+    border-top: 2px solid rgb(233, 233, 233);
+    border-right: 2px solid rgb(233, 233, 233);
+    border-bottom: 2px solid rgb(233, 233, 233);
+}
+#showTournamentRight{
+  width: 100%;
+  height: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#showTournamentRightChild{
+    width: 97%;
+    height: 100%;
+    background-color: black;
+    border-radius: 12px;
+    background-image: url(../images/olympicslogo.jpeg);
+    background-position: center ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    border-top: 2px solid white;
+    border-left: 2px solid white;
+    border-bottom: 2px solid white;
+}
+#tableAndFixturesSection{
+    width: 100%;
+    height: 100vh;
+    margin-top: 30px;
+    background-color: rgb(233, 233, 233);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 15px;
+    gap: 15px;
+}
+#tableBox{
+    width: 90%;
+    height: 83%; 
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid rgb(95, 55, 227);
+}
+/* FIXURES STYLING */
+#fixturesBox{
+    width: 90%;
+    height: 100%; 
+    border-radius: 15px;
+    background-image: url(../images/rashfordheaderimage.jpeg);
+    background-position: contain;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 2px solid rgb(95, 55, 227);
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 10px;
+}
+.fixturesDesign{
+    width: 100%;
+    height: 14%;
+    background-color: rgb(215, 215, 215);
+    display: flex;
+    font-size: 15px;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    font-weight: 500;
+}
+#fixturesContainner{
+    width: 83%;
+    height: 95%;
+    display: flex;
+    flex-direction: column;
+}
+#fixturesContainnerText{
+    width: 100%;
+    height: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#showTournamentSection{
+    width: 100%;
+    height: 85vh;
+    margin-top: 30px;
+    background-color: rgb(95, 55, 227);
+}
+#showTournamentContainner{
+    width: 100%;
+    height: 90%;
+    display: flex;
+    gap: 10px;
+}
+#showTournamentCenter{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+#showTournamentCenterBoxOne{
+    width: 47.3%;
+    height: 46%;
+    background-color: white;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/cafchampionsleauge.jpeg);
+    background-position: center top;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxTwo{
+    width: 47.3%;
+    height: 46%;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/uefachampionsleaguelogo.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxThree{
+    width: 20%;
+    height: 90%;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/fifaworldcup.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: none;
+}
+#showTournamentCenterBoxFour{
+    width: 47.3%;
+    height: 46%;
+    background-color: black;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/premierleague.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxFive{
+    width: 47.3%;
+    height: 47%;
+    background-color: black;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/motogplogo.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxFive > p:first-child{
+    text-align: center;
+    padding-top: 25px;
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+    -webkit-text-stroke: 1.5px black;
+}
+#signUpInterfaceContainner{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(233, 233, 233);
+}
+#signUpLeftSide{
+    width: 100%;
+    height: 25%;
+    background-color: rgb(95, 55, 227);
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    padding-right: 0rem;
+    
+    clip-path: none !important
+}
+#signUpRightSide{
+    width: 100%;
+    height: 80%;
+    background-color: rgb(233, 233, 233);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-right: 0;
+    position: relative;
+}
+#signBox{
+    width: 90%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+#signUpLeftSideBox > p:nth-child(2){
+  display: block;
+  font-size: 10px;
+  color: rgb(233, 233, 233);
+  font-weight: 500;
+}
+#signUpLeftSideBox > p:nth-child(3){
+    display: block;
+    font-size: 10px;
+    color: rgb(233, 233, 233);
+    font-weight: 500;
+}
+#signUpConnectSignIn{
+    display: flex;
+    gap: 5px;
+    margin-top: 18rem;
+    display: none;
+}
+#signUpErrorMessage{
+    position: absolute;
+    top: 1.5rem;
+    right: 1rem;
+    font-size: 13px;
+}
+#googleBox > p:nth-child(2){
+    font-size: 8px;
+    font-weight: 500;
+}
+#appleBox > p:nth-child(2){
+    font-size: 8px;
+    font-weight: 500;
+}
+#withEmailText{
+    width: 26%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    font-size: 9px;
+    color: rgb(62, 62, 62);
+}
+#signUpConnectSignInMobile{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 5%;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 15px;
+}
+#SignUpToSignInMobile{
+    border: none;
+    background-color: transparent;
+    color: rgb(95, 55, 227);
+    font-weight: 500;
+    cursor: pointer;
+}
+#signUpConnectSignInMobile > p:first-child{
+    font-size: 11px;
+}
+#signUpConnectSignInMobile > button:nth-child(2){
+    font-size: 11px;
+}
+#logInInterface{
+    width: 100%;
+    height: 100vh;
+    display: none;
+}
+#logInInterfaceContainner{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column-reverse;
+    background-color: rgb(233, 233, 233);
+}
+#logInLeftSide{
+    width: 100%;
+    height: 75%;
+    background-color: rgb(233, 233, 233);
+
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+#logInBox{
+    width: 90%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+#logInGoogleBox > p:nth-child(2){
+    font-size: 8px;
+    font-weight: 500;
+}
+#logInAppleBox > p:nth-child(2){
+    font-size: 8px;
+    font-weight: 500;
+}
+#logInWithEmailText{
+    width: 26%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    font-size: 8px;
+    color: rgb(62, 62, 62);
+    padding-bottom: 4px;
+}
+
+#logInRightSide{
+    width: 100%;
+    height: 25%;
+    background-color: rgb(95, 55, 227);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+
+    clip-path: none !important
+}
+#logoLogIn{
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#logInErrorMessage{
+    position: absolute;
+    top: 11rem;
+    right: 1rem;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+#signInConnectSignUp{
+    display: none;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 18rem;
+}
+#signInConnectSignUpMobile{
+    display: flex;
+    width: 100%;
+    height: 7%;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+#SignInToSignUpMobile{
+    border: none;
+    background-color: transparent;
+    color: rgb(95, 55, 227);
+    font-weight: 500;
+    cursor: pointer;
+}
+#signInConnectSignUpMobile > p:first-child{
+    font-size: 11px;
+}
+#signInConnectSignUpMobile > button:nth-child(2){
+    font-size: 11px;
+}
+}
+@media (min-width: 320px) and (max-width: 480px){
+#headerSection{
+    width: 100%;
+    height: 40vh;
+    background-color: rgb(233, 233, 233);
+    padding: 5px 20px 0 20px;
+}
+#hamburgerIcon{
+    display: block;
+    font-size: 30px;
+}
+#mainNavigation{
+    display: none;
+}
+#logIn{
+    padding: 3px 10px;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 2px;
+    font-size: 9px;
+}
+#signUp{
+   padding:  3px 5px;
+   border: none;
+   background-color: black;
+   color: white;
+   border-radius: 2px;
+   font-size: 9px;
+}
+#introText{
+    width: 100%;
+    height: 75%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+
+}
+#introText > p:nth-child(3){
+    padding-top: 30px;
+    font-size: 12px;
+    font-weight: 500;
+}
+#introText > p:nth-child(4){
+    font-size: 12px;
+    font-weight: 500;
+    padding-top: 5px;
+}
+#showTournamentSection{
+    width: 100%;
+    height: 85vh;
+    margin-top: 30px;
+    background-color: rgb(95, 55, 227);
+}
+#showTournamentSection > p:first-child{
+    padding-top: 10px;
+    padding-bottom: 20px;
+    font-size: 25px;
+    font-weight: bolder;
+    text-align: center;
+    color: rgb(233, 233, 233);
+}
+#showTournamentContainner{
+    width: 100%;
+    height: 85%;
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+#showTournamentLeft{
+  width: 100%;
+  height: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#showTournamentLeftChild{
+    width: 97%;
+    height: 100%;
+    background-color: black;
+    border-radius: 12px;
+    background-image: url(../images/fifaworldcup.jpeg);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+    border-top: 2px solid rgb(233, 233, 233);
+    border-right: 2px solid rgb(233, 233, 233);
+    border-bottom: 2px solid rgb(233, 233, 233);
+}
+#showTournamentRight{
+  width: 100%;
+  height: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#showTournamentRightChild{
+    width: 97%;
+    height: 100%;
+    background-color: black;
+    border-radius: 12px;
+    background-image: url(../images/olympicslogo.jpeg);
+    background-position: center ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    border-top: 2px solid white;
+    border-left: 2px solid white;
+    border-bottom: 2px solid white;
+}
+#tableAndFixturesSection{
+    width: 100%;
+    height: 100vh;
+    margin-top: 30px;
+    background-color: rgb(233, 233, 233);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 15px;
+    gap: 15px;
+}
+#tableBox{
+    width: 90%;
+    height: 83%; 
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid rgb(95, 55, 227);
+}
+/* FIXURES STYLING */
+#fixturesBox{
+    width: 97%;
+    height: 100%; 
+    border-radius: 15px;
+    background-image: url(../images/rashfordheaderimage.jpeg);
+    background-position: contain;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 2px solid rgb(95, 55, 227);
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 10px;
+}
+.fixturesDesign{
+    width: 100%;
+    height: 14%;
+    background-color: rgb(215, 215, 215);
+    display: flex;
+    font-size: 15px;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    font-weight: 500;
+}
+#showTournamentSection{
+    width: 100%;
+    height: 85vh;
+    margin-top: 30px;
+    background-color: rgb(95, 55, 227);
+}
+#showTournamentContainner{
+    width: 100%;
+    height: 90%;
+    display: flex;
+    gap: 10px;
+}
+#showTournamentCenter{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+#showTournamentCenterBoxOne{
+    width: 47.3%;
+    height: 46%;
+    background-color: white;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/cafchampionsleauge.jpeg);
+    background-position: center top;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxTwo{
+    width: 47.3%;
+    height: 46%;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/uefachampionsleaguelogo.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxThree{
+    width: 20%;
+    height: 90%;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/fifaworldcup.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: none;
+}
+#showTournamentCenterBoxFour{
+    width: 47.3%;
+    height: 46%;
+    background-color: black;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/premierleague.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxFive{
+    width: 47.3%;
+    height: 47%;
+    background-color: black;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/motogplogo.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxFive > p:first-child{
+    text-align: center;
+    padding-top: 25px;
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+    -webkit-text-stroke: 1.5px black;
+}
+#signUpInterfaceContainner{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(233, 233, 233);
+}
+#signUpLeftSide{
+    width: 100%;
+    height: 25%;
+    background-color: rgb(95, 55, 227);
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    padding-right: 0rem;
+    
+    clip-path: none !important
+}
+#signUpRightSide{
+    width: 100%;
+    height: 80%;
+    background-color: rgb(233, 233, 233);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-right: 0;
+    position: relative;
+}
+#signBox{
+    width: 90%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+#signUpLeftSideBox > p:nth-child(2){
+  display: block;
+  font-size: 12px;
+  color: rgb(233, 233, 233);
+  font-weight: 500;
+}
+#signUpLeftSideBox > p:nth-child(3){
+    display: block;
+    font-size: 12px;
+    color: rgb(233, 233, 233);
+    font-weight: 500;
+}
+#signUpConnectSignIn{
+    display: flex;
+    gap: 5px;
+    margin-top: 18rem;
+    display: none;
+}
+#signUpErrorMessage{
+    position: absolute;
+    top: 1.5rem;
+    right: 1rem;
+    font-size: 13px;
+}
+#googleBox > p:nth-child(2){
+    font-size: 9px;
+    font-weight: 500;
+}
+#appleBox > p:nth-child(2){
+    font-size: 9px;
+    font-weight: 500;
+}
+#withEmailText{
+    width: 26%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    font-size: 10px;
+    color: rgb(62, 62, 62);
+    padding-bottom: 2px;
+}
+#signUpConnectSignInMobile{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 5%;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 15px;
+}
+#SignUpToSignInMobile{
+    border: none;
+    background-color: transparent;
+    color: rgb(95, 55, 227);
+    font-weight: 500;
+    cursor: pointer;
+}
+#signUpConnectSignInMobile > p:first-child{
+    font-size: 13px;
+}
+#signUpConnectSignInMobile > button:nth-child(2){
+    font-size: 13px;
+}
+/* LOGIN RESPONSIVENESS */
+#logInInterface{
+    width: 100%;
+    height: 100vh;
+    display: none;
+}
+#logInInterfaceContainner{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column-reverse;
+    background-color: rgb(233, 233, 233);
+}
+#logInLeftSide{
+    width: 100%;
+    height: 75%;
+    background-color: rgb(233, 233, 233);
+
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+#logInBox{
+    width: 90%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+#logInGoogleBox > p:nth-child(2){
+    font-size: 10px;
+    font-weight: 500;
+}
+#logInAppleBox > p:nth-child(2){
+    font-size: 10px;
+    font-weight: 500;
+}
+#logInWithEmailText{
+    width: 26%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    font-size: 10px;
+    color: rgb(62, 62, 62);
+    padding-bottom: 2px;
+}
+
+#logInRightSide{
+    width: 100%;
+    height: 25%;
+    background-color: rgb(95, 55, 227);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+
+    clip-path: none !important
+}
+#logoLogIn{
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#logInErrorMessage{
+    position: absolute;
+    top: 11rem;
+    right: 1rem;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+#signInConnectSignUp{
+    display: none;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 18rem;
+}
+#signInConnectSignUpMobile{
+    display: flex;
+    width: 100%;
+    height: 7%;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+#SignInToSignUpMobile{
+    border: none;
+    background-color: transparent;
+    color: rgb(95, 55, 227);
+    font-weight: 500;
+    cursor: pointer;
+}
+#signInConnectSignUpMobile > p:first-child{
+    font-size: 11px;
+}
+#signInConnectSignUpMobile > button:nth-child(2){
+    font-size: 11px;
+}
+}
+@media (min-width: 481px) and (max-width: 650px){
+    #headerSection{
+    width: 100%;
+    height: 40vh;
+    background-color: rgb(233, 233, 233);
+    padding: 5px 20px 0 20px;
+}
+    #hamburgerIcon{
+    display: block;
+    font-size: 30px;
+}
+#mainNavigation{
+    display: none;
+}
+#introText{
+    width: 100%;
+    height: 75%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+
+}
+#introText > p:nth-child(3){
+    padding-top: 30px;
+    font-size: 12px;
+    font-weight: 500;
+}
+#introText > p:nth-child(4){
+    font-size: 12px;
+    font-weight: 500;
+    padding-top: 5px;
+}
+#showTournamentSection{
+    width: 100%;
+    height: 85vh;
+    margin-top: 30px;
+    background-color: rgb(95, 55, 227);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#showTournamentSection > p:first-child{
+    padding-top: 10px;
+    padding-bottom: 20px;
+    font-size: 25px;
+    font-weight: bolder;
+    text-align: center;
+    color: rgb(233, 233, 233);
+}
+#showTournamentContainner{
+    width: 80%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#showTournamentLeft{
+  width: 100%;
+  height: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#showTournamentLeftChild{
+    width: 97%;
+    height: 100%;
+    background-color: black;
+    border-radius: 12px;
+    background-image: url(../images/fifaworldcup.jpeg);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+    border-top: 2px solid rgb(233, 233, 233);
+    border-right: 2px solid rgb(233, 233, 233);
+    border-bottom: 2px solid rgb(233, 233, 233);
+}
+#showTournamentRight{
+  width: 100%;
+  height: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#showTournamentRightChild{
+    width: 97%;
+    height: 100%;
+    background-color: black;
+    border-radius: 12px;
+    background-image: url(../images/olympicslogo.jpeg);
+    background-position: center ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    border-top: 2px solid white;
+    border-left: 2px solid white;
+    border-bottom: 2px solid white;
+}
+#tableAndFixturesSection{
+    width: 100%;
+    height: 100vh;
+    margin-top: 30px;
+    background-color: rgb(233, 233, 233);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 15px;
+    gap: 15px;
+}
+#tableBox{
+    width: 70%;
+    height: 83%; 
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid rgb(95, 55, 227);
+}
+/* FIXURES STYLING */
+#fixturesBox{
+    width: 70%;
+    height: 100%; 
+    border-radius: 15px;
+    background-image: url(../images/rashfordheaderimage.jpeg);
+    background-position: contain;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 2px solid rgb(95, 55, 227);
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 10px;
+}
+.fixturesDesign{
+    width: 100%;
+    height: 14%;
+    background-color: rgb(215, 215, 215);
+    display: flex;
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    font-weight: 500;
+}
+#showTournamentCenter{
+    width: 100%;
+    height: 60%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+#showTournamentCenterBoxOne{
+    width: 47.3%;
+    height: 48%;
+    background-color: white;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/cafchampionsleauge.jpeg);
+    background-position: center top;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxTwo{
+    width: 47.3%;
+    height: 48%;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/uefachampionsleaguelogo.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxThree{
+    width: 20%;
+    height: 90%;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/fifaworldcup.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: none;
+}
+#showTournamentCenterBoxFour{
+    width: 47.3%;
+    height: 48%;
+    background-color: black;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/premierleague.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxFive{
+    width: 47.3%;
+    height: 48%;
+    background-color: black;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/motogplogo.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxFive > p:first-child{
+    text-align: center;
+    padding-top: 25px;
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+    -webkit-text-stroke: 1.5px black;
+}
+#signUpInterfaceContainner{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(233, 233, 233);
+}
+#signUpLeftSide{
+    width: 100%;
+    height: 25%;
+    background-color: rgb(95, 55, 227);
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    padding-right: 0rem;
+    
+    clip-path: none !important
+}
+#signUpRightSide{
+    width: 100%;
+    height: 80%;
+    background-color: rgb(233, 233, 233);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-right: 0;
+    position: relative;
+}
+#signBox{
+    width: 70%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+#signUpLeftSideBox > p:nth-child(2){
+  display: block;
+  font-size: 12px;
+  color: rgb(233, 233, 233);
+  font-weight: 500;
+}
+#signUpLeftSideBox > p:nth-child(3){
+    display: block;
+    font-size: 12px;
+    color: rgb(233, 233, 233);
+    font-weight: 500;
+}
+#signUpConnectSignIn{
+    display: flex;
+    gap: 5px;
+    margin-top: 18rem;
+    display: none;
+}
+#signUpErrorMessage{
+    position: absolute;
+    top: 1.5rem;
+    right: 1rem;
+    font-size: 13px;
+}
+#googleBox > p:nth-child(2){
+    font-size: 9px;
+    font-weight: 500;
+}
+#appleBox > p:nth-child(2){
+    font-size: 9px;
+    font-weight: 500;
+}
+#withEmailText{
+    width: 26%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    font-size: 10px;
+    color: rgb(62, 62, 62);
+    padding-bottom: 1px;
+}
+#signUpConnectSignInMobile{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 5%;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 15px;
+}
+#SignUpToSignInMobile{
+    border: none;
+    background-color: transparent;
+    color: rgb(95, 55, 227);
+    font-weight: 500;
+    cursor: pointer;
+}
+#signUpConnectSignInMobile > p:first-child{
+    font-size: 13px;
+}
+#signUpConnectSignInMobile > button:nth-child(2){
+    font-size: 13px;
+}
+/* LOGIN RESPONSIVENESS */
+#logInInterface{
+    width: 100%;
+    height: 100vh;
+    display: none;
+}
+#logInInterfaceContainner{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column-reverse;
+    background-color: rgb(233, 233, 233);
+}
+#logInLeftSide{
+    width: 100%;
+    height: 75%;
+    background-color: rgb(233, 233, 233);
+
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+#logInBox{
+    width: 70%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+#logInGoogleBox > p:nth-child(2){
+    font-size: 10px;
+    font-weight: 500;
+}
+#logInAppleBox > p:nth-child(2){
+    font-size: 10px;
+    font-weight: 500;
+}
+#logInWithEmailText{
+    width: 26%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    font-size: 10px;
+    color: rgb(62, 62, 62);
+    padding-bottom: 2px;
+}
+
+#logInRightSide{
+    width: 100%;
+    height: 25%;
+    background-color: rgb(95, 55, 227);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+
+    clip-path: none !important
+}
+#logoLogIn{
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#logInErrorMessage{
+    position: absolute;
+    top: 11rem;
+    right: 1rem;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+#signInConnectSignUp{
+    display: none;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 18rem;
+}
+#signInConnectSignUpMobile{
+    display: flex;
+    width: 100%;
+    height: 7%;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+#SignInToSignUpMobile{
+    border: none;
+    background-color: transparent;
+    color: rgb(95, 55, 227);
+    font-weight: 500;
+    cursor: pointer;
+}
+#signInConnectSignUpMobile > p:first-child{
+    font-size: 11px;
+}
+#signInConnectSignUpMobile > button:nth-child(2){
+    font-size: 11px;
+}
+}
+@media (min-width: 651px) and (max-width: 900px){
+    #introText > p:nth-child(3){
+    padding-top: 50px;
+    font-size: 17px;
+    font-weight: 500;
+}
+#introText > p:nth-child(4){
+    font-size: 17px;
+    font-weight: 500;
+    padding-top: 5px;
+}
+#showTournamentSection{
+    width: 100%;
+    height: 85vh;
+    margin-top: 30px;
+    background-color: rgb(95, 55, 227);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#showTournamentSection > p:first-child{
+    padding-top: 10px;
+    padding-bottom: 20px;
+    font-size: 25px;
+    font-weight: bolder;
+    text-align: center;
+    color: rgb(233, 233, 233);
+}
+#showTournamentContainner{
+    width: 70%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#showTournamentLeft{
+  width: 100%;
+  height: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#showTournamentLeftChild{
+    width: 97%;
+    height: 100%;
+    background-color: black;
+    border-radius: 12px;
+    background-image: url(../images/fifaworldcup.jpeg);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+    border-top: 2px solid rgb(233, 233, 233);
+    border-right: 2px solid rgb(233, 233, 233);
+    border-bottom: 2px solid rgb(233, 233, 233);
+}
+#showTournamentRight{
+  width: 100%;
+  height: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#showTournamentRightChild{
+    width: 97%;
+    height: 100%;
+    background-color: black;
+    border-radius: 12px;
+    background-image: url(../images/olympicslogo.jpeg);
+    background-position: center ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    border-top: 2px solid white;
+    border-left: 2px solid white;
+    border-bottom: 2px solid white;
+}
+#tableAndFixturesSection{
+    width: 100%;
+    height: 100vh;
+    margin-top: 30px;
+    background-color: rgb(233, 233, 233);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 15px;
+    gap: 15px;
+}
+#tableBox{
+    width: 70%;
+    height: 83%; 
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid rgb(95, 55, 227);
+}
+/* FIXURES STYLING */
+#fixturesBox{
+    width: 70%;
+    height: 100%; 
+    border-radius: 15px;
+    background-image: url(../images/rashfordheaderimage.jpeg);
+    background-position: contain;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 2px solid rgb(95, 55, 227);
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 10px;
+}
+.fixturesDesign{
+    width: 100%;
+    height: 14%;
+    background-color: rgb(215, 215, 215);
+    display: flex;
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    font-weight: 500;
+}
+#showTournamentCenter{
+    width: 100%;
+    height: 60%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+#showTournamentCenterBoxOne{
+    width: 47.3%;
+    height: 48%;
+    background-color: white;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/olympicslogo.jpeg);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxTwo{
+    width: 47.3%;
+    height: 48%;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/uefachampionsleaguelogo.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxThree{
+    width: 20%;
+    height: 90%;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/fifaworldcup.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: none;
+}
+#showTournamentCenterBoxFour{
+    width: 47.3%;
+    height: 48%;
+    background-color: black;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/premierleague.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxFive{
+    width: 47.3%;
+    height: 48%;
+    background-color: black;
+    border-radius: 12px;
+    border: 2px solid rgb(233, 233, 233);
+    background-image: url(../images/motogplogo.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#showTournamentCenterBoxFive > p:first-child{
+    text-align: center;
+    padding-top: 25px;
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+    -webkit-text-stroke: 1.5px black;
+}
+#signBox{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+#signUpConnectSignInMobile{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 5%;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 15px;
+}
+#signUpConnectSignIn{
+    gap: 5px;
+    margin-top: 18rem;
+    display: none;
+}
+
+
+/* LOG IN RESPONIVENESS */
+#logInBox{
+    width: 83%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+#logoLogIn{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 2rem;
+}
+#signInConnectSignUp{
+    display: none;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 18rem;
+}
+#signInConnectSignUpMobile{
+    display: flex;
+    width: 100%;
+    height: 7%;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+#SignInToSignUpMobile{
+    border: none;
+    background-color: transparent;
+    color: rgb(95, 55, 227);
+    font-weight: 500;
+    cursor: pointer;
+}
+#signInConnectSignUpMobile > p:first-child{
+    font-size: 13px;
+}
+#signInConnectSignUpMobile > button:nth-child(2){
+    font-size: 13px;
+}
+}
+@media (min-width: 901px) and (max-width: 1100px){
+   #signBox{
+    width: 80%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+#signUpConnectSignInMobile{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 5%;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 15px;
+}
+#signUpConnectSignIn{
+    gap: 5px;
+    margin-top: 18rem;
+    display: none;
+} 
+
+}
